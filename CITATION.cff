@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Narrative Similarity in Aesop's Fables"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: "Duračka"
+    given-names: Martin
+    affiliation: "Institute of Artificial Intelligence, Technical University of Košice"
+  - family-names: "Čižmár"
+    given-names: Daniel
+    affiliation: "Institute of Artificial Intelligence, Technical University of Košice"
+  - family-names: Hodor
+    given-names: "Slavomír"
+    affiliation: "Institute of Artificial Intelligence, Technical University of Košice"

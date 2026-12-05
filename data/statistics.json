@@ -1,0 +1,25 @@
+{
+  "source_url": "https://www.gutenberg.org/cache/epub/21/pg21-images.html",
+  "source_sha256": "e5e1c7a919a1ba8992d3df0e80d8beef2253a16684ca80bd2eaf706fe931d133",
+  "seed": 42,
+  "source_chapters": 312,
+  "standalone_morals_removed": 113,
+  "inline_morals_removed": 1,
+  "dropped_by_length": 0,
+  "dropped_as_near_duplicates": 0,
+  "candidate_pool": 312,
+  "plot_motifs": 33,
+  "triplets": 116,
+  "distinct_stories_in_triplets": 174,
+  "words_in_triplet_stories": {
+    "min": 36,
+    "median": 96.0,
+    "max": 384
+  },
+  "lexical_contrast_relative_to_motif_peer": {
+    "contrast_higher": 28,
+    "peer_higher": 43,
+    "within_0.02": 45
+  },
+  "human_labels": 0
+}

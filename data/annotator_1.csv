@@ -1,0 +1,117 @@
+id,choice,category,note
+fable-0001,B,course_of_action,"The food seems like a lucky find to the hungry animal, but it is precisely what puts it in danger."
+fable-0002,A,theme,Both conversations contrast physical beauty with another ability.
+fable-0003,B,course_of_action,An attempt to ease the workload leaves the characters working under even worse conditions.
+fable-0004,A,theme,"A companion fails to help at the crucial moment, even though help could reasonably be expected."
+fable-0005,B,theme,Quarrelling and refusing to cooperate weaken the whole group.
+fable-0006,A,theme,Both characters boast about an advantage while overlooking the danger they face.
+fable-0007,A,course_of_action,"A predator lures its prey with an apparently friendly offer, and the prey sees through it in time."
+fable-0008,B,course_of_action,"A predator resorts to deception, but experienced prey refuses to come closer."
+fable-0009,A,course_of_action,Tempting food keeps the animal in place and prevents it from escaping in time.
+fable-0010,A,outcome,"A dishonest person tries to obtain a reward, but the claim ultimately fails."
+fable-0011,A,course_of_action,"After an act of mercy, the roles reverse and the rescued character helps its rescuer."
+fable-0012,A,course_of_action,Two rivals fight over a resource and give a third party a chance to profit from their dispute.
+fable-0013,A,course_of_action,"A predator disguises itself, and wary prey sees through the deception in time."
+fable-0014,A,course_of_action,"An animal tries to imitate another creature's skill, and the attempt costs it its life."
+fable-0015,A,theme,Advice that sounds helpful conceals the self-interest of the one giving it.
+fable-0016,B,course_of_action,A precaution against an expected threat fails because mortal danger comes in an unexpected way.
+fable-0017,A,theme,Both recipients of help turn against the one who gave them shelter.
+fable-0018,A,course_of_action,The prospect of a fairer division leads characters to abandon their former duties and ultimately harms those who walked away.
+fable-0019,B,course_of_action,A predator persuades its prey to give up its protection and then easily overpowers it.
+fable-0020,B,course_of_action,Trying to get more all at once costs the characters even what they already had.
+fable-0021,B,course_of_action,A character gets what they want by making a promise they then openly break.
+fable-0022,B,course_of_action,A test exposes a false claim made to gain an advantage.
+fable-0023,A,course_of_action,The monkeys keep up the appearance of human behaviour until an unexpected test gives them away.
+fable-0024,A,theme,Waiting for outside help is not enough. You have to get to work yourself.
+fable-0025,A,course_of_action,A hunted animal escapes to a hiding place where another enemy eventually finds it.
+fable-0026,B,course_of_action,Animals make an impression thanks to a disguise and end up losing it in front of an audience.
+fable-0027,B,course_of_action,An animal later repays a person's help at a moment when the person's life is at stake.
+fable-0028,B,theme,"A character overestimates its advantage, and its complacency backfires."
+fable-0029,B,course_of_action,A self-proclaimed healer boasts of abilities that are contradicted by his own condition.
+fable-0030,A,course_of_action,"The animals linger over tempting food, lose their chance to escape, and regret it too late."
+fable-0031,A,theme,Both fables emphasise the need to take the initiative in getting work done.
+fable-0032,A,course_of_action,Trying to imitate an admired animal causes the imitator to lose an ability of its own.
+fable-0033,A,course_of_action,A fight between two animals creates an opening for a bird of prey outside the dispute.
+fable-0034,B,course_of_action,Trying to double the gain costs the character even the benefit they already had.
+fable-0035,A,course_of_action,The recipient turns its newfound power against the one that helped it.
+fable-0036,B,course_of_action,"A character has an inflated sense of its standing, and someone finally tells it outright how little people think of it."
+fable-0037,A,outcome,Asking for help is meant to improve the animal's position but instead leaves it more dependent on a human.
+fable-0038,A,course_of_action,"The doe picks a place where she feels safer from hunters, and another threat finds her there."
+fable-0039,A,theme,"In both cases, a claim is met with disbelief just when its truth matters."
+fable-0040,B,outcome,An intervention meant to solve the original problem makes things worse for those who tried to fix it.
+fable-0041,B,course_of_action,An animal's trick backfires and the animal itself ends up as prey.
+fable-0042,B,outcome,A person concentrates on harming an animal and ends up suffering an unexpected loss themselves.
+fable-0043,B,course_of_action,"A laden ass falls while crossing water, and its load then makes its situation worse."
+fable-0044,A,theme,"When a group loses the protection it gained by standing together with others, an enemy defeats it easily."
+fable-0045,A,course_of_action,"A shepherd lets animals grow under his protection, and they then turn their strength against him."
+fable-0046,B,course_of_action,An animal imitates something it does not understand and dies in the attempt.
+fable-0047,B,theme,Both characters consider what they will need if danger comes later.
+fable-0048,A,course_of_action,The weaker party persuades a dangerous animal to oblige it and thereby deprives it of its advantage.
+fable-0049,A,theme,Both plots ask who can be held responsible for violence.
+fable-0050,B,course_of_action,An animal refuses a chance to be rescued and pays for sticking to its decision.
+fable-0051,B,course_of_action,"A character gets what they want by making a promise, then disappoints the other party when it is time to keep it."
+fable-0052,A,theme,A character pins their hopes on an expected gain that they have yet to secure.
+fable-0053,B,course_of_action,A father gives his sons a practical task designed to teach them a lesson.
+fable-0054,A,theme,"The very thing the character boasts about puts it in danger, while an undervalued quality could help it survive."
+fable-0055,B,course_of_action,Repeated exposure to something that initially unsettles a person gradually changes their reaction.
+fable-0056,B,theme,"A character thinks they matter more than the other party thinks they do, and the other party brings them back down to earth."
+fable-0057,B,course_of_action,A bird tries to acquire another bird's ability by imitating it and pays dearly for the attempt.
+fable-0058,B,course_of_action,"A weaker animal dares to insult a stronger one only from a safe position, and the stronger animal points that out at once."
+fable-0059,B,course_of_action,"Two travelling companions respond differently to gain and danger, and one points out the other's inconsistency."
+fable-0060,B,theme,"In both cases, someone openly questions what the healer claims on the strength of his performance."
+fable-0061,B,course_of_action,"The first rescue is later repaid with a second, when the rescued character stops an impending attack in time."
+fable-0062,B,course_of_action,A character gives itself away as soon as it speaks while pretending to be someone else.
+fable-0063,A,course_of_action,"A predator looks for an excuse, the prey argues back, and the predator eats it anyway."
+fable-0064,B,theme,"When danger strikes on the road, it becomes clear how much the companions can rely on one another."
+fable-0065,A,theme,"In both cases, danger must be considered ahead of time, while there is still something that can be done."
+fable-0066,B,outcome,"A character tricks another, but the unexpected consequence falls on the trickster."
+fable-0067,B,course_of_action,"A predator cannot reach its prey directly and tries to trick it, but the alert animal does not fall for it."
+fable-0068,B,course_of_action,The eagle first kills another animal's young and then loses its own offspring.
+fable-0069,B,course_of_action,"Someone tries to steer the animal away from danger, but it stubbornly insists on its own course."
+fable-0070,B,course_of_action,"After the first rescue, the roles reverse and the rescued character averts a threat to the rescuer."
+fable-0071,A,theme,An argument about the appearance of feathers ends with a point about their practical value.
+fable-0072,A,course_of_action,An animal takes a label it has been given as an honour until a more experienced companion explains what it means.
+fable-0073,A,theme,A statement fails to convince when the person hearing it has reason to doubt the speaker's credibility.
+fable-0074,B,course_of_action,"A known predator tries to deceive another animal, but that animal distrusts it because it knows its nature."
+fable-0075,B,course_of_action,"A wolf offers another animal what seems like good grazing, and the animal immediately sees what the wolf is really after."
+fable-0076,A,ambiguity,"Both options involve retaliation. In A, the original wrong comes back in the same form, which reminds me of the exchange of dinners."
+fable-0077,B,course_of_action,"A hiding place chosen out of fear offers only a temporary sense of safety, and the character dies there."
+fable-0078,B,course_of_action,"Two rivals struggle for the upper hand, and a third unexpectedly intervenes and gains the advantage."
+fable-0079,B,course_of_action,A predator persuades the animals to abandon their existing alliance and then attacks them.
+fable-0080,A,course_of_action,"An ass copies another animal's antics, breaks something, and is beaten for behaviour that the other animal got away with."
+fable-0081,A,course_of_action,"An animal is captivated by another creature's voice, tries to imitate it, and loses something it already had in the process."
+fable-0082,A,theme,"In both plots, helping someone backfires on the benefactor and is followed by death and belated regret."
+fable-0083,A,course_of_action,"A predator makes an accusation, the weaker victim refutes it, and the predator eats the victim anyway."
+fable-0084,A,theme,Both fables explore blame for group violence and end with an objection to the initial judgement.
+fable-0085,A,course_of_action,A keeper tries to increase the steady yield from a laying hen and ends up losing it altogether.
+fable-0086,A,outcome,An animal asks for a change and ends up in an even worse position under human control.
+fable-0087,B,course_of_action,"The disguise works as long as the animal stays quiet. Once it makes its usual sound, the others recognise it."
+fable-0088,A,course_of_action,"A lion lures prey into his den, but the animal notices a clue at the entrance that gives away his intentions."
+fable-0089,B,course_of_action,The initial harm is followed by retaliation that makes the offender experience something like what they did to the other character.
+fable-0090,A,ambiguity,"Both options show an escape from danger. In A, one character persuades the one who holds its life in their hands, and the threat shifts to another character."
+fable-0091,A,theme,"During a journey together, one companion fails to help the other in need."
+fable-0092,B,course_of_action,"The first encounter causes the character to flee. Later encounters ease the fear, and the character eventually dares to come closer."
+fable-0093,B,theme,The strength or physical advantage the character relies on does not guarantee success on its own.
+fable-0094,A,course_of_action,"A character has an inflated sense of its standing, and a short reply shows what others think of it."
+fable-0095,B,theme,"A character overestimates its importance, and an observer brings it back to reality with a single remark."
+fable-0096,B,theme,Comparing birds shows that appearance is only one quality and that another can matter more.
+fable-0097,A,course_of_action,"An animal imitates the monkey in hopes of getting the same response, but it is beaten and driven out."
+fable-0098,A,theme,Good looks on their own are worth less than an ability that serves a practical purpose.
+fable-0099,A,course_of_action,"An animal envies the favour another enjoys, imitates its antics, and ends up beaten and driven out."
+fable-0100,B,course_of_action,"A character ruins its reputation, and the next time it needs help, nobody trusts its plea."
+fable-0101,A,course_of_action,"The characters wait for something appealing whose real worth they have misjudged, and their waiting comes to nothing."
+fable-0102,A,course_of_action,"The weaker animal invents a pretext, the predator obliges, then takes a blow and ceases to be a threat."
+fable-0103,A,outcome,The chosen course is meant to bring a benefit but makes things worse for the animals affected.
+fable-0104,B,theme,A character treats what they have as though their expectation for the future were certain and loses their existing supply.
+fable-0105,A,course_of_action,"One animal dares to insult another only because it is out of reach, and the other points this out immediately."
+fable-0106,B,theme,A character gets others to do what they want indirectly by giving them a reason of their own to act.
+fable-0107,B,outcome,The one who meant to harm another unexpectedly falls prey to a different animal.
+fable-0108,B,course_of_action,An initially strong reaction fades with repeated exposure until it disappears altogether.
+fable-0109,A,course_of_action,A jackdaw changes its appearance to gain an advantage among other birds and fails to secure it once it is exposed.
+fable-0110,B,course_of_action,"A character gives another the means to harm others, thereby putting itself in danger too."
+fable-0111,A,theme,"In both fables, the fox values intelligence more than good looks."
+fable-0112,B,course_of_action,"The prey fends off the attack with an unusual request. The wolf obliges, loses its prey, and reproaches itself for agreeing."
+fable-0113,A,ambiguity,"The encounter with a snake ends the same way in B. In A, however, the prospect of an easy meal is what kills the animals in both stories."
+fable-0114,A,course_of_action,An animal acting in its own interest persuades another to enter a pit from which it cannot easily escape on its own.
+fable-0115,B,course_of_action,A rescued animal gets an opportunity to return the favour and saves its benefactor just before disaster strikes.
+fable-0116,B,theme,A fox finds itself in a difficult position and tries to turn things around by persuading others while concealing its own interest.
